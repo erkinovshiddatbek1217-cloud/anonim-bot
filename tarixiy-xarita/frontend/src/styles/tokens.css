@@ -1,0 +1,146 @@
+/*
+ * Dizayn tokenlari.
+ *
+ * Ranglar ikkita rejimda aniqlanadi: `[data-theme="dark"]` va `[data-theme="light"]`.
+ * Interfeys o'lchamlari `--scale` orqali boshqariladi — projektor rejimida shu
+ * bitta qiymat oshirilishi bilan butun interfeys kattalashadi.
+ */
+
+:root {
+  /* Tipografika */
+  --font-sans: 'Inter', 'Manrope', ui-sans-serif, system-ui, -apple-system,
+    'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+
+  --scale: 1;
+  --text-xs: calc(0.72rem * var(--scale));
+  --text-sm: calc(0.82rem * var(--scale));
+  --text-base: calc(0.94rem * var(--scale));
+  --text-md: calc(1.06rem * var(--scale));
+  --text-lg: calc(1.3rem * var(--scale));
+  --text-xl: calc(1.7rem * var(--scale));
+  --text-2xl: calc(2.2rem * var(--scale));
+  --text-3xl: calc(3rem * var(--scale));
+
+  --tracking-wide: 0.08em;
+  --tracking-wider: 0.16em;
+
+  /* Masofalar */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --panel-width: 420px;
+  --header-height: 60px;
+
+  /* Animatsiya */
+  --ease: cubic-bezier(0.22, 0.68, 0.24, 1);
+  --dur-fast: 140ms;
+  --dur: 240ms;
+  --dur-slow: 420ms;
+}
+
+/* ------------------------------- Qorong'i ------------------------------- */
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #080b11;
+  --bg-elevated: #0e1420;
+  --surface: #121a28;
+  --surface-2: #182233;
+  --surface-3: #1f2b3f;
+  --border: rgba(148, 173, 210, 0.14);
+  --border-strong: rgba(148, 173, 210, 0.28);
+
+  --text: #e9eef8;
+  --text-muted: #96a5bd;
+  --text-dim: #6b7b95;
+
+  --accent: #e0b04a;
+  --accent-strong: #f0c76a;
+  --accent-dim: rgba(224, 176, 74, 0.16);
+  --accent-contrast: #1a1305;
+
+  --info: #59a5f5;
+  --success: #4cc38a;
+  --warning: #e8a33d;
+  --danger: #f2626b;
+
+  /* Xarita */
+  --map-ocean-1: #060a11;
+  --map-ocean-2: #0d1726;
+  --map-land: #22304a;
+  --map-land-empty: #1a2334;
+  --map-border: rgba(150, 180, 225, 0.35);
+  --map-hover: #33456a;
+  --map-selected: #e0b04a;
+  --map-selected-border: #ffe6a6;
+  --map-graticule: rgba(140, 175, 225, 0.08);
+  --map-glow: rgba(120, 170, 255, 0.28);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.75);
+  --shadow-lg: 0 32px 64px -24px rgba(0, 0, 0, 0.85);
+}
+
+/* -------------------------------- Yorug' -------------------------------- */
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #eef1f6;
+  --bg-elevated: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f4f6fa;
+  --surface-3: #e8ecf3;
+  --border: rgba(23, 42, 71, 0.12);
+  --border-strong: rgba(23, 42, 71, 0.24);
+
+  --text: #121a28;
+  --text-muted: #56637a;
+  --text-dim: #7b8798;
+
+  --accent: #a9761a;
+  --accent-strong: #8c6013;
+  --accent-dim: rgba(169, 118, 26, 0.12);
+  --accent-contrast: #fffaf0;
+
+  --info: #1f6fd0;
+  --success: #1f8b5f;
+  --warning: #b57415;
+  --danger: #c8353f;
+
+  --map-ocean-1: #dfe8f3;
+  --map-ocean-2: #cddcee;
+  --map-land: #f7f4ec;
+  --map-land-empty: #e9e6de;
+  --map-border: rgba(60, 82, 112, 0.4);
+  --map-hover: #ffeec6;
+  --map-selected: #d8a63e;
+  --map-selected-border: #8c6013;
+  --map-graticule: rgba(60, 90, 130, 0.1);
+  --map-glow: rgba(90, 130, 190, 0.25);
+
+  --shadow-sm: 0 1px 2px rgba(23, 42, 71, 0.08);
+  --shadow: 0 12px 28px -14px rgba(23, 42, 71, 0.3);
+  --shadow-lg: 0 30px 60px -28px rgba(23, 42, 71, 0.35);
+}
+
+/* Projektor rejimi: yiriklashtirilgan tipografika va yuqori kontrast. */
+[data-mode='projector'] {
+  --scale: 1.5;
+  --panel-width: 40vw;
+  --header-height: 72px;
+  --border: rgba(180, 205, 240, 0.26);
+  --text-muted: #b3c1d6;
+}

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Ma'lumotlar bazasi (lokal SQLite fayli)
+*.db
+*.db-wal
+*.db-shm
+
+# Yuklangan rasmlar
+backend/media/*
+!backend/media/.gitkeep
+
+# Muhit sozlamalari
+.env
+.env.local
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+*.local
+
+# Muharrir
+.DS_Store
+.idea/
+.vscode/
